@@ -1,0 +1,4231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portofolio Rafah Al Khuzaymah - Mahasiswa Sistem Informasi dengan pengalaman di bidang retail, kasir, pelayanan pelanggan, dan teknologi.">
+
+    <meta name="author" content="Rafah Al Khuzaymah">
+
+    <title>Rafah Al Khuzaymah | Portofolio</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONT
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- =====================================================
+         BOOTSTRAP
+    ====================================================== -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- =====================================================
+         BOOTSTRAP ICON
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <style>
+
+        /* =====================================================
+           ROOT
+        ====================================================== */
+
+        :root {
+
+            --blue: #2563eb;
+            --blue-light: #60a5fa;
+            --blue-dark: #1e3a8a;
+
+            --sky: #38bdf8;
+
+            --background: #f5f9ff;
+            --card: rgba(255,255,255,.78);
+
+            --text: #172033;
+            --muted: #667085;
+
+            --border: rgba(37,99,235,.12);
+
+            --shadow:
+                0 20px 60px rgba(30,64,175,.10);
+
+            --gradient:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #38bdf8
+                );
+
+        }
+
+
+        /* =====================================================
+           DARK MODE
+        ====================================================== */
+
+        body.dark {
+
+            --background: #07111f;
+
+            --card: rgba(13,27,46,.78);
+
+            --text: #f3f7ff;
+
+            --muted: #9caec7;
+
+            --border: rgba(96,165,250,.15);
+
+            --shadow:
+                0 20px 60px rgba(0,0,0,.35);
+
+        }
+
+
+        /* =====================================================
+           GLOBAL
+        ====================================================== */
+
+        * {
+
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            font-family: 'DM Sans', sans-serif;
+
+            background: var(--background);
+
+            color: var(--text);
+
+            overflow-x: hidden;
+
+            transition:
+                background .4s ease,
+                color .4s ease;
+
+        }
+
+
+        a {
+
+            text-decoration: none;
+
+        }
+
+
+        section {
+
+            padding: 100px 0;
+
+            position: relative;
+
+        }
+
+
+        /* =====================================================
+           BACKGROUND DECORATION
+        ====================================================== */
+
+        .background-shape {
+
+            position: fixed;
+
+            border-radius: 50%;
+
+            filter: blur(90px);
+
+            opacity: .16;
+
+            pointer-events: none;
+
+            z-index: -1;
+
+        }
+
+
+        .shape-one {
+
+            width: 350px;
+            height: 350px;
+
+            background: #2563eb;
+
+            top: 5%;
+            left: -150px;
+
+        }
+
+
+        .shape-two {
+
+            width: 400px;
+            height: 400px;
+
+            background: #38bdf8;
+
+            right: -180px;
+            top: 45%;
+
+        }
+
+
+        .shape-three {
+
+            width: 300px;
+            height: 300px;
+
+            background: #60a5fa;
+
+            bottom: 0;
+            left: 30%;
+
+        }
+
+
+        /* =====================================================
+           NAVBAR
+        ====================================================== */
+
+        .navbar {
+
+            background:
+                rgba(255,255,255,.76);
+
+            backdrop-filter:
+                blur(20px);
+
+            -webkit-backdrop-filter:
+                blur(20px);
+
+            border-bottom:
+                1px solid var(--border);
+
+            transition: .4s;
+
+            z-index: 9999;
+
+        }
+
+
+        body.dark .navbar {
+
+            background:
+                rgba(7,17,31,.78);
+
+        }
+
+
+        .navbar-brand {
+
+            font-size: 1.4rem;
+
+            font-weight: 700;
+
+            color: var(--blue) !important;
+
+        }
+
+
+        .navbar-brand span {
+
+            color: var(--text);
+
+        }
+
+
+        .nav-link {
+
+            color: var(--text) !important;
+
+            font-weight: 500;
+
+            margin-left: 8px;
+
+            padding: 8px 12px !important;
+
+            border-radius: 10px;
+
+            transition: .3s;
+
+        }
+
+
+        .nav-link:hover {
+
+            color: var(--blue) !important;
+
+            background: rgba(37,99,235,.07);
+
+        }
+
+
+        .theme-btn {
+
+            width: 42px;
+            height: 42px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 50%;
+
+            background: var(--card);
+
+            color: var(--blue);
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            transition: .3s;
+
+        }
+
+
+        .theme-btn:hover {
+
+            transform: rotate(20deg) scale(1.08);
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ====================================================== */
+
+        .hero {
+
+            min-height: 100vh;
+
+            display: flex;
+
+            align-items: center;
+
+            padding-top: 120px;
+
+            overflow: hidden;
+
+            background:
+
+                radial-gradient(
+                    circle at 10% 20%,
+                    rgba(37,99,235,.12),
+                    transparent 32%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    rgba(56,189,248,.12),
+                    transparent 32%
+                );
+
+        }
+
+
+        .hero-content {
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        .hero-badge {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            padding: 9px 16px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(37,99,235,.08);
+
+            border:
+                1px solid rgba(37,99,235,.12);
+
+            color: var(--blue);
+
+            font-size: .86rem;
+
+            font-weight: 600;
+
+            margin-bottom: 22px;
+
+        }
+
+
+        .online-dot {
+
+            width: 8px;
+            height: 8px;
+
+            background: #22c55e;
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 5px rgba(34,197,94,.12);
+
+        }
+
+
+        .hero-title {
+
+            font-family:
+                'Playfair Display',
+                serif;
+
+            font-size:
+                clamp(3rem, 7vw, 5.8rem);
+
+            line-height: 1.02;
+
+            font-weight: 700;
+
+            margin-bottom: 22px;
+
+        }
+
+
+        .hero-title span {
+
+            background:
+                var(--gradient);
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .hero-description {
+
+            max-width: 650px;
+
+            color: var(--muted);
+
+            font-size: 1.05rem;
+
+            line-height: 1.85;
+
+            margin-bottom: 28px;
+
+        }
+
+
+        .hero-highlight {
+
+            color: var(--blue);
+
+            font-weight: 700;
+
+        }
+
+
+        /* =====================================================
+           HERO BUTTON
+        ====================================================== */
+
+        .btn-primary-custom {
+
+            background: var(--gradient);
+
+            border: none;
+
+            color: white;
+
+            padding: 13px 23px;
+
+            border-radius: 50px;
+
+            font-weight: 600;
+
+            box-shadow:
+                0 12px 30px rgba(37,99,235,.22);
+
+            transition: .3s;
+
+        }
+
+
+        .btn-primary-custom:hover {
+
+            color: white;
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 18px 40px rgba(37,99,235,.30);
+
+        }
+
+
+        .btn-outline-custom {
+
+            padding: 12px 23px;
+
+            border-radius: 50px;
+
+            border: 1px solid var(--border);
+
+            color: var(--text);
+
+            font-weight: 600;
+
+            background: var(--card);
+
+            transition: .3s;
+
+        }
+
+
+        .btn-outline-custom:hover {
+
+            color: var(--blue);
+
+            border-color: var(--blue);
+
+            transform: translateY(-3px);
+
+        }
+
+
+        /* =====================================================
+           HERO MINI INFO
+        ====================================================== */
+
+        .hero-mini-info {
+
+            display: flex;
+
+            gap: 25px;
+
+            margin-top: 35px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .mini-item {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--muted);
+
+            font-size: .9rem;
+
+        }
+
+
+        .mini-item i {
+
+            color: var(--blue);
+
+            font-size: 1.1rem;
+
+        }
+
+
+        /* =====================================================
+           PROFILE
+        ====================================================== */
+
+        .profile-area {
+
+            position: relative;
+
+            width: 400px;
+
+            height: 400px;
+
+            margin: auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+        }
+
+
+        .profile-glow {
+
+            position: absolute;
+
+            width: 330px;
+            height: 330px;
+
+            border-radius: 50%;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #38bdf8
+                );
+
+            filter: blur(55px);
+
+            opacity: .35;
+
+            animation:
+                glow 4s ease-in-out infinite;
+
+        }
+
+
+        .profile-ring {
+
+            width: 320px;
+            height: 320px;
+
+            border-radius: 50%;
+
+            padding: 10px;
+
+            position: relative;
+
+            z-index: 2;
+
+            background:
+
+                linear-gradient(
+                    145deg,
+                    #ffffff,
+                    #bfdbfe,
+                    #60a5fa,
+                    #2563eb
+                );
+
+            box-shadow:
+
+                0 30px 70px
+                rgba(30,64,175,.25),
+
+                inset 0 0 20px
+                rgba(255,255,255,.8);
+
+            transition: .3s;
+
+        }
+
+
+        .profile-photo-wrapper {
+
+            width: 100%;
+            height: 100%;
+
+            border-radius: 50%;
+
+            overflow: hidden;
+
+            background: #dbeafe;
+
+        }
+
+
+        .profile-photo {
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            object-position: center;
+
+            transform: scale(1.07);
+
+            filter:
+                contrast(1.04)
+                brightness(1.02)
+                saturate(1.04);
+
+        }
+
+
+        @keyframes glow {
+
+            0%,100% {
+
+                transform: scale(1);
+
+                opacity: .28;
+
+            }
+
+            50% {
+
+                transform: scale(1.1);
+
+                opacity: .42;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           FLOATING CARDS
+        ====================================================== */
+
+        .floating-card {
+
+            position: absolute;
+
+            z-index: 5;
+
+            padding: 12px 16px;
+
+            border-radius: 16px;
+
+            background:
+                rgba(255,255,255,.82);
+
+            backdrop-filter: blur(15px);
+
+            border:
+                1px solid rgba(255,255,255,.7);
+
+            box-shadow:
+                0 15px 35px rgba(30,64,175,.12);
+
+            font-size: .8rem;
+
+            font-weight: 600;
+
+            animation:
+                floating 4s ease-in-out infinite;
+
+        }
+
+
+        body.dark .floating-card {
+
+            background:
+                rgba(15,31,52,.82);
+
+            border-color:
+                rgba(96,165,250,.15);
+
+        }
+
+
+        .floating-one {
+
+            top: 50px;
+
+            left: -20px;
+
+        }
+
+
+        .floating-two {
+
+            right: -20px;
+
+            bottom: 45px;
+
+            animation-delay: 1s;
+
+        }
+
+
+        @keyframes floating {
+
+            0%,100% {
+
+                transform: translateY(0);
+
+            }
+
+            50% {
+
+                transform: translateY(-9px);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           SECTION HEADER
+        ====================================================== */
+
+        .section-label {
+
+            color: var(--blue);
+
+            font-size: .8rem;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .section-title {
+
+            font-family:
+                'Playfair Display',
+                serif;
+
+            font-size: 2.7rem;
+
+            font-weight: 700;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .section-title span {
+
+            color: var(--blue);
+
+        }
+
+
+        .section-description {
+
+            color: var(--muted);
+
+            max-width: 650px;
+
+            line-height: 1.8;
+
+            margin: auto;
+
+        }
+
+
+        /* =====================================================
+           GENERAL CARD
+        ====================================================== */
+
+        .modern-card {
+
+            height: 100%;
+
+            padding: 30px;
+
+            border-radius: 24px;
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            box-shadow: var(--shadow);
+
+            backdrop-filter: blur(15px);
+
+            transition: .35s;
+
+        }
+
+
+        .modern-card:hover {
+
+            transform: translateY(-8px);
+
+            box-shadow:
+                0 25px 60px rgba(30,64,175,.15);
+
+            border-color:
+                rgba(37,99,235,.22);
+
+        }
+
+
+        /* =====================================================
+           ABOUT
+        ====================================================== */
+
+        .about-section {
+
+            background:
+                linear-gradient(
+                    180deg,
+                    transparent,
+                    rgba(37,99,235,.025)
+                );
+
+        }
+
+
+        .about-card {
+
+            padding: 45px;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(219,234,254,.8),
+                    rgba(255,255,255,.7)
+                );
+
+            border:
+                1px solid var(--border);
+
+        }
+
+
+        body.dark .about-card {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(30,64,175,.12),
+                    rgba(13,27,46,.7)
+                );
+
+        }
+
+
+        .about-card p {
+
+            color: var(--muted);
+
+            line-height: 1.9;
+
+        }
+
+
+        .about-points {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2,1fr);
+
+            gap: 12px;
+
+            margin-top: 25px;
+
+        }
+
+
+        .about-point {
+
+            padding: 12px;
+
+            border-radius: 12px;
+
+            background:
+                rgba(255,255,255,.55);
+
+            border:
+                1px solid var(--border);
+
+            font-size: .88rem;
+
+            font-weight: 600;
+
+        }
+
+
+        body.dark .about-point {
+
+            background:
+                rgba(255,255,255,.03);
+
+        }
+
+
+        .about-point i {
+
+            color: var(--blue);
+
+            margin-right: 7px;
+
+        }
+
+
+        /* =====================================================
+           EDUCATION
+        ====================================================== */
+
+        .education-card {
+
+            position: relative;
+
+            padding-left: 75px;
+
+        }
+
+
+        .education-icon {
+
+            position: absolute;
+
+            left: 0;
+            top: 0;
+
+            width: 52px;
+            height: 52px;
+
+            border-radius: 16px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            background:
+                rgba(37,99,235,.1);
+
+            color: var(--blue);
+
+            font-size: 1.3rem;
+
+        }
+
+
+        .education-year {
+
+            display: inline-block;
+
+            padding: 5px 11px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(37,99,235,.08);
+
+            color: var(--blue);
+
+            font-size: .75rem;
+
+            font-weight: 700;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .education-card h4 {
+
+            font-size: 1.15rem;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .education-card p {
+
+            color: var(--muted);
+
+            margin: 0;
+
+            line-height: 1.7;
+
+            font-size: .9rem;
+
+        }
+
+
+        /* =====================================================
+           SKILLS
+        ====================================================== */
+
+        .skill-card {
+
+            text-align: left;
+
+            padding: 25px;
+
+        }
+
+
+        .skill-top {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 14px;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .skill-icon {
+
+            width: 48px;
+            height: 48px;
+
+            border-radius: 14px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            background:
+                rgba(37,99,235,.09);
+
+            color: var(--blue);
+
+            font-size: 1.3rem;
+
+        }
+
+
+        .skill-card h5 {
+
+            margin: 0;
+
+            font-size: 1rem;
+
+        }
+
+
+        .skill-card p {
+
+            color: var(--muted);
+
+            font-size: .78rem;
+
+            margin: 3px 0 0;
+
+        }
+
+
+        .skill-percent {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            font-size: .75rem;
+
+            color: var(--muted);
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .progress {
+
+            height: 7px;
+
+            background:
+                rgba(37,99,235,.08);
+
+            border-radius: 50px;
+
+            overflow: hidden;
+
+        }
+
+
+        .progress-bar {
+
+            width: 0;
+
+            background: var(--gradient);
+
+            border-radius: 50px;
+
+            transition:
+                width 1.4s ease;
+
+        }
+
+
+        /* =====================================================
+           EXPERIENCE
+        ====================================================== */
+
+        .timeline {
+
+            position: relative;
+
+            max-width: 900px;
+
+            margin: auto;
+
+        }
+
+
+        .timeline::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 24px;
+
+            top: 0;
+            bottom: 0;
+
+            width: 2px;
+
+            background:
+                linear-gradient(
+                    var(--blue),
+                    rgba(37,99,235,.05)
+                );
+
+        }
+
+
+        .timeline-item {
+
+            position: relative;
+
+            padding-left: 70px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .timeline-dot {
+
+            position: absolute;
+
+            left: 14px;
+
+            top: 20px;
+
+            width: 22px;
+            height: 22px;
+
+            border-radius: 50%;
+
+            background: var(--blue);
+
+            border:
+                5px solid var(--background);
+
+            box-shadow:
+                0 0 0 3px rgba(37,99,235,.15);
+
+            z-index: 2;
+
+        }
+
+
+        .experience-card {
+
+            padding: 28px;
+
+            border-radius: 22px;
+
+            background: var(--card);
+
+            border:
+                1px solid var(--border);
+
+            box-shadow: var(--shadow);
+
+            transition: .35s;
+
+        }
+
+
+        .experience-card:hover {
+
+            transform: translateX(5px);
+
+            border-color:
+                rgba(37,99,235,.22);
+
+        }
+
+
+        .experience-top {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            align-items: flex-start;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .experience-duration {
+
+            padding: 6px 12px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(37,99,235,.08);
+
+            color: var(--blue);
+
+            font-size: .72rem;
+
+            font-weight: 700;
+
+            white-space: nowrap;
+
+        }
+
+
+        .experience-card h4 {
+
+            font-size: 1.1rem;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .experience-company {
+
+            color: var(--blue);
+
+            font-size: .85rem;
+
+            font-weight: 600;
+
+        }
+
+
+        .experience-card p {
+
+            color: var(--muted);
+
+            line-height: 1.8;
+
+            font-size: .9rem;
+
+            margin-bottom: 0;
+
+        }
+
+
+        /* =====================================================
+           PROJECT
+        ====================================================== */
+
+        .project-card {
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .project-card::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+            height: 180px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(37,99,235,.07);
+
+            right: -80px;
+            top: -80px;
+
+        }
+
+
+        .project-icon {
+
+            width: 62px;
+            height: 62px;
+
+            border-radius: 18px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            background:
+                var(--gradient);
+
+            color: white;
+
+            font-size: 1.6rem;
+
+            margin-bottom: 20px;
+
+            box-shadow:
+                0 12px 25px rgba(37,99,235,.2);
+
+        }
+
+
+        .project-label {
+
+            color: var(--blue);
+
+            font-size: .75rem;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .project-card h3 {
+
+            font-size: 1.4rem;
+
+            margin: 8px 0 14px;
+
+        }
+
+
+        .project-card p {
+
+            color: var(--muted);
+
+            line-height: 1.8;
+
+            font-size: .9rem;
+
+        }
+
+
+        .tech-badge {
+
+            display: inline-block;
+
+            padding: 6px 11px;
+
+            margin: 3px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(37,99,235,.08);
+
+            color: var(--blue);
+
+            font-size: .72rem;
+
+            font-weight: 600;
+
+        }
+
+
+        /* =====================================================
+           STATISTICS
+        ====================================================== */
+
+        .stats-wrapper {
+
+            border-top:
+                1px solid var(--border);
+
+            border-bottom:
+                1px solid var(--border);
+
+            padding: 45px 0;
+
+        }
+
+
+        .stat-item {
+
+            text-align: center;
+
+            padding: 10px;
+
+        }
+
+
+        .stat-number {
+
+            font-size: 2.5rem;
+
+            font-weight: 700;
+
+            background:
+                var(--gradient);
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .stat-label {
+
+            color: var(--muted);
+
+            font-size: .82rem;
+
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ====================================================== */
+
+        .contact-box {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 70px 30px;
+
+            border-radius: 32px;
+
+            text-align: center;
+
+            color: white;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #1d4ed8,
+                    #2563eb,
+                    #38bdf8
+                );
+
+            box-shadow:
+                0 30px 70px rgba(37,99,235,.25);
+
+        }
+
+
+        .contact-box::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+            height: 300px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,.08);
+
+            top: -150px;
+            right: -100px;
+
+        }
+
+
+        .contact-box::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 200px;
+            height: 200px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,.07);
+
+            bottom: -100px;
+            left: -50px;
+
+        }
+
+
+        .contact-content {
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        .contact-box h2 {
+
+            font-family:
+                'Playfair Display',
+                serif;
+
+            font-size: 2.7rem;
+
+        }
+
+
+        .contact-box p {
+
+            max-width: 600px;
+
+            margin: 15px auto 30px;
+
+            line-height: 1.8;
+
+            opacity: .9;
+
+        }
+
+
+        .contact-btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            padding: 12px 20px;
+
+            border-radius: 50px;
+
+            background: white;
+
+            color: #1d4ed8;
+
+            font-weight: 600;
+
+            transition: .3s;
+
+        }
+
+
+        .contact-btn:hover {
+
+            color: #1d4ed8;
+
+            transform: translateY(-4px);
+
+        }
+
+
+        /* =====================================================
+           SOCIAL
+        ====================================================== */
+
+        .social-links {
+
+            display: flex;
+
+            gap: 10px;
+
+            margin-top: 25px;
+
+        }
+
+
+        .social-link {
+
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+
+            background:
+                rgba(37,99,235,.08);
+
+            color: var(--blue);
+
+            transition: .3s;
+
+        }
+
+
+        .social-link:hover {
+
+            background: var(--blue);
+
+            color: white;
+
+            transform: translateY(-4px);
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ====================================================== */
+
+        footer {
+
+            padding: 35px 0;
+
+            color: var(--muted);
+
+            text-align: center;
+
+            font-size: .85rem;
+
+        }
+
+
+        /* =====================================================
+           REVEAL
+        ====================================================== */
+
+        .reveal {
+
+            opacity: 0;
+
+            transform: translateY(35px);
+
+            transition:
+                opacity .8s ease,
+                transform .8s ease;
+
+        }
+
+
+        .reveal.active {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+        }
+
+
+        /* =====================================================
+           TOAST
+        ====================================================== */
+
+        .custom-toast {
+
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            z-index: 99999;
+
+            padding: 14px 18px;
+
+            border-radius: 15px;
+
+            background: var(--card);
+
+            border:
+                1px solid var(--border);
+
+            box-shadow: var(--shadow);
+
+            color: var(--text);
+
+            transform:
+                translateY(100px);
+
+            opacity: 0;
+
+            transition: .4s;
+
+        }
+
+
+        .custom-toast.show {
+
+            transform:
+                translateY(0);
+
+            opacity: 1;
+
+        }
+
+
+        /* =====================================================
+           TABLET
+        ====================================================== */
+
+        @media(max-width:991px) {
+
+            .hero {
+
+                text-align: center;
+
+            }
+
+
+            .hero-description {
+
+                margin-left: auto;
+                margin-right: auto;
+
+            }
+
+
+            .hero-mini-info {
+
+                justify-content: center;
+
+            }
+
+
+            .social-links {
+
+                justify-content: center;
+
+            }
+
+
+            .profile-area {
+
+                margin-top: 70px;
+
+            }
+
+
+            .navbar-collapse {
+
+                padding: 15px 0;
+
+            }
+
+
+            .nav-link {
+
+                margin: 3px 0;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ====================================================== */
+
+        @media(max-width:576px) {
+
+            section {
+
+                padding: 75px 0;
+
+            }
+
+
+            .container {
+
+                padding-left: 20px;
+                padding-right: 20px;
+
+            }
+
+
+            .hero {
+
+                padding-top: 115px;
+
+            }
+
+
+            .hero-title {
+
+                font-size: 3rem;
+
+            }
+
+
+            .hero-description {
+
+                font-size: .92rem;
+
+                line-height: 1.75;
+
+            }
+
+
+            .hero-buttons {
+
+                width: 100%;
+
+            }
+
+
+            .btn-primary-custom,
+            .btn-outline-custom {
+
+                width: 100%;
+
+                text-align: center;
+
+            }
+
+
+            .hero-mini-info {
+
+                gap: 14px;
+
+            }
+
+
+            .mini-item {
+
+                font-size: .78rem;
+
+            }
+
+
+            .profile-area {
+
+                width: 290px;
+
+                height: 290px;
+
+            }
+
+
+            .profile-ring {
+
+                width: 235px;
+
+                height: 235px;
+
+            }
+
+
+            .profile-glow {
+
+                width: 245px;
+                height: 245px;
+
+            }
+
+
+            .floating-card {
+
+                font-size: .65rem;
+
+                padding: 9px 11px;
+
+            }
+
+
+            .floating-one {
+
+                left: -5px;
+
+                top: 25px;
+
+            }
+
+
+            .floating-two {
+
+                right: -5px;
+
+                bottom: 25px;
+
+            }
+
+
+            .section-title {
+
+                font-size: 2.2rem;
+
+            }
+
+
+            .about-card {
+
+                padding: 28px 22px;
+
+            }
+
+
+            .about-points {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .modern-card {
+
+                padding: 23px;
+
+            }
+
+
+            .education-card {
+
+                padding-left: 65px;
+
+            }
+
+
+            .experience-top {
+
+                flex-direction: column;
+
+            }
+
+
+            .timeline::before {
+
+                left: 10px;
+
+            }
+
+
+            .timeline-item {
+
+                padding-left: 35px;
+
+            }
+
+
+            .timeline-dot {
+
+                left: 0;
+
+            }
+
+
+            .experience-card {
+
+                padding: 21px;
+
+            }
+
+
+            .contact-box {
+
+                padding: 50px 20px;
+
+            }
+
+
+            .contact-box h2 {
+
+                font-size: 2.2rem;
+
+            }
+
+
+            .contact-btn {
+
+                width: 100%;
+
+                justify-content: center;
+
+            }
+
+
+            .custom-toast {
+
+                left: 20px;
+
+                right: 20px;
+
+                bottom: 20px;
+
+                text-align: center;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BACKGROUND
+====================================================== -->
+
+<div class="background-shape shape-one"></div>
+<div class="background-shape shape-two"></div>
+<div class="background-shape shape-three"></div>
+
+
+
+<!-- =====================================================
+     NAVBAR
+====================================================== -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+
+            Rafah<span>.</span>
+
+        </a>
+
+
+        <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <i class="bi bi-list fs-2"></i>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbarNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">
+                        Beranda
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">
+                        Tentang
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">
+                        Pendidikan
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">
+                        Keahlian
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">
+                        Proyek
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#experience">
+                        Pengalaman
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-2">
+
+                    <button
+                        class="theme-btn"
+                        id="themeButton">
+
+                        <i
+                            class="bi bi-moon-fill"
+                            id="themeIcon">
+                        </i>
+
+                    </button>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+====================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+
+            <div class="col-lg-7 hero-content reveal">
+
+
+                <div class="hero-badge">
+
+                    <span class="online-dot"></span>
+
+                    Terbuka untuk peluang kerja
+
+                </div>
+
+
+                <h1 class="hero-title">
+
+                    Halo, saya
+
+                    <span>
+                        Rafah.
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Saya adalah mahasiswa
+
+                    <strong class="hero-highlight">
+                        Sistem Informasi
+                    </strong>
+
+                    dengan latar belakang
+
+                    <strong class="hero-highlight">
+                        Rekayasa Perangkat Lunak
+                    </strong>
+
+                    serta pengalaman di bidang
+
+                    <strong class="hero-highlight">
+                        retail, kasir, pelayanan pelanggan,
+                        dan operasional.
+                    </strong>
+
+                </p>
+
+
+                <p class="hero-description">
+
+                    Saya memiliki ketertarikan pada teknologi,
+                    pengembangan website, desain antarmuka,
+                    serta terus mengembangkan kemampuan
+                    profesional dan komunikasi.
+
+                </p>
+
+
+                <div
+                    class="d-flex gap-3 flex-wrap hero-buttons">
+
+                    <a
+                        href="#projects"
+                        class="btn-primary-custom">
+
+                        Lihat Proyek
+
+                        <i class="bi bi-arrow-down-right ms-2"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#contact"
+                        class="btn-outline-custom">
+
+                        Hubungi Saya
+
+                    </a>
+
+                </div>
+
+
+                <div class="hero-mini-info">
+
+                    <div class="mini-item">
+
+                        <i class="bi bi-mortarboard"></i>
+
+                        <span>
+                            Mahasiswa Sistem Informasi
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-item">
+
+                        <i class="bi bi-briefcase"></i>
+
+                        <span>
+                            Berpengalaman di Retail & F&B
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="social-links">
+
+
+                    <a
+                        href="https://www.instagram.com/ara.f__/"
+                        target="_blank"
+                        class="social-link"
+                        title="Instagram">
+
+                        <i class="bi bi-instagram"></i>
+
+                    </a>
+
+
+                    <a
+                        href="https://github.com/araakhzmh"
+                        target="_blank"
+                        class="social-link"
+                        title="GitHub">
+
+                        <i class="bi bi-github"></i>
+
+                    </a>
+
+
+                    <a
+                        href="mailto:rafahalkhuzaymah@gmail.com"
+                        class="social-link"
+                        title="Email">
+
+                        <i class="bi bi-envelope"></i>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 PHOTO
+            ================================================== -->
+
+            <div class="col-lg-5 reveal">
+
+
+                <div
+                    class="profile-area"
+                    id="profileArea">
+
+
+                    <div class="profile-glow"></div>
+
+
+                    <div
+                        class="profile-ring"
+                        id="profileRing">
+
+
+                        <div class="profile-photo-wrapper">
+
+                            <img
+                                src="araa.jpeg"
+                                alt="Foto Rafah Al Khuzaymah"
+                                class="profile-photo">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-one">
+
+                        <i class="bi bi-code-slash text-primary me-1"></i>
+
+                        Teknologi & Web
+
+                    </div>
+
+
+                    <div class="floating-card floating-two">
+
+                        <i class="bi bi-people text-primary me-1"></i>
+
+                        Pelayanan & Tim
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+====================================================== -->
+
+<section id="about" class="about-section">
+
+    <div class="container">
+
+
+        <div class="about-card reveal">
+
+            <div class="row align-items-center">
+
+
+                <div class="col-lg-5 mb-4 mb-lg-0">
+
+                    <div class="section-label">
+                        Tentang Saya
+                    </div>
+
+                    <h2 class="section-title">
+
+                        Profil
+
+                        <span>
+                            Profesional
+                        </span>
+
+                    </h2>
+
+                    <p class="mb-0">
+
+                        Pribadi yang memiliki semangat
+                        untuk belajar, berkembang, dan
+                        memberikan hasil terbaik dalam
+                        setiap pekerjaan.
+
+                    </p>
+
+                </div>
+
+
+                <div class="col-lg-7">
+
+                    <p>
+
+                        Saya adalah
+
+                        <strong>
+                            Rafah Al Khuzaymah
+                        </strong>,
+
+                        mahasiswa Program Studi Sistem Informasi
+                        di Universitas Pamulang dan lulusan
+                        SMK Informatika Utama jurusan
+                        Rekayasa Perangkat Lunak.
+
+                    </p>
+
+
+                    <p>
+
+                        Saya memiliki pengalaman kerja di bidang
+                        retail dan pelayanan pelanggan. Pengalaman
+                        tersebut membuat saya terbiasa melakukan
+                        transaksi, menggunakan sistem POS dan EDC,
+                        menjaga kerapian produk, serta bekerja
+                        secara tim.
+
+                    </p>
+
+
+                    <p class="mb-0">
+
+                        Di sisi lain, saya juga memiliki ketertarikan
+                        pada teknologi, pengembangan website,
+                        dan desain. Saya senang mempelajari hal
+                        baru dan terbuka terhadap kesempatan
+                        untuk mengembangkan kemampuan.
+
+                    </p>
+
+
+                    <div class="about-points">
+
+                        <div class="about-point">
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            Cepat Belajar
+
+                        </div>
+
+
+                        <div class="about-point">
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            Bertanggung Jawab
+
+                        </div>
+
+
+                        <div class="about-point">
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            Komunikatif
+
+                        </div>
+
+
+                        <div class="about-point">
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            Mampu Bekerja Tim
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EDUCATION
+====================================================== -->
+
+<section id="education">
+
+    <div class="container">
+
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="section-label">
+                Riwayat Pendidikan
+            </div>
+
+            <h2 class="section-title">
+
+                Pendidikan
+
+                <span>
+                    Saya
+                </span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Latar belakang pendidikan yang menjadi
+                dasar pengembangan kemampuan saya
+                di bidang teknologi dan sistem informasi.
+
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- UNIVERSITAS -->
+
+            <div class="col-lg-6 reveal">
+
+                <div class="modern-card education-card">
+
+
+                    <div class="education-icon">
+
+                        <i class="bi bi-mortarboard-fill"></i>
+
+                    </div>
+
+
+                    <span class="education-year">
+
+                        Saat Ini
+
+                    </span>
+
+
+                    <h4>
+                        Universitas Pamulang
+                    </h4>
+
+
+                    <p class="fw-semibold">
+
+                        Program Studi Sistem Informasi
+
+                    </p>
+
+
+                    <p class="mt-2">
+
+                        Fakultas Ilmu Komputer
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SMK -->
+
+            <div class="col-lg-6 reveal">
+
+                <div class="modern-card education-card">
+
+
+                    <div class="education-icon">
+
+                        <i class="bi bi-laptop"></i>
+
+                    </div>
+
+
+                    <span class="education-year">
+
+                        Lulusan
+
+                    </span>
+
+
+                    <h4>
+                        SMK Informatika Utama
+                    </h4>
+
+
+                    <p class="fw-semibold">
+
+                        Rekayasa Perangkat Lunak
+
+                    </p>
+
+
+                    <p class="mt-2">
+
+                        Mempelajari dasar pengembangan
+                        perangkat lunak dan teknologi web.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SKILLS
+====================================================== -->
+
+<section id="skills">
+
+    <div class="container">
+
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="section-label">
+                Kemampuan
+            </div>
+
+            <h2 class="section-title">
+
+                Keahlian
+
+                <span>
+                    Saya
+                </span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Kemampuan teknis dan profesional yang
+                saya gunakan dalam kegiatan akademik,
+                project, maupun pekerjaan.
+
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- HTML -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-filetype-html"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>HTML</h5>
+
+                            <p>Struktur Website</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CSS -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-filetype-css"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>CSS</h5>
+
+                            <p>Web Styling</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOTSTRAP -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-bootstrap"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>Bootstrap</h5>
+
+                            <p>Responsive Design</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- JAVASCRIPT -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-filetype-js"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>JavaScript</h5>
+
+                            <p>Interaksi Website</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PHP -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-filetype-php"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>PHP</h5>
+
+                            <p>Backend Website</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LARAVEL -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-code-slash"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>Laravel</h5>
+
+                            <p>Framework PHP</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MYSQL -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-database"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>MySQL</h5>
+
+                            <p>Database</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OFFICE -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-file-earmark-spreadsheet"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>Microsoft Office</h5>
+
+                            <p>Administrasi</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>70%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="70">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- POS -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-credit-card"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>POS & EDC</h5>
+
+                            <p>Transaksi Retail</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>80%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="80">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PELAYANAN -->
+
+            <div class="col-12 col-sm-6 col-lg-3 reveal">
+
+                <div class="modern-card skill-card">
+
+                    <div class="skill-top">
+
+                        <div class="skill-icon">
+
+                            <i class="bi bi-people"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h5>Pelayanan</h5>
+
+                            <p>Customer Service</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-percent">
+
+                        <span>Kemampuan</span>
+
+                        <strong>85%</strong>
+
+                    </div>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            data-width="85">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROJECT
+====================================================== -->
+
+<section id="projects">
+
+    <div class="container">
+
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="section-label">
+                Portofolio
+            </div>
+
+            <h2 class="section-title">
+
+                Proyek
+
+                <span>
+                    Saya
+                </span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Salah satu proyek website yang pernah
+                saya kerjakan selama menempuh pendidikan.
+
+            </p>
+
+        </div>
+
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8 reveal">
+
+
+                <div class="modern-card project-card">
+
+
+                    <div class="project-icon">
+
+                        <i class="bi bi-mortarboard-fill"></i>
+
+                    </div>
+
+
+                    <div class="project-label">
+
+                        Proyek Website
+
+                    </div>
+
+
+                    <h3>
+
+                        PPDB Online
+                        MTs Al Karimiyah
+
+                    </h3>
+
+
+                    <p>
+
+                        Website Penerimaan Peserta Didik Baru
+                        (PPDB) Online yang dibuat untuk membantu
+                        proses pendaftaran siswa baru secara
+                        digital melalui website.
+
+                    </p>
+
+
+                    <p>
+
+                        Proyek ini berfokus pada digitalisasi
+                        proses pendaftaran sehingga informasi
+                        dan data calon siswa dapat dikelola
+                        melalui sistem berbasis website.
+
+                    </p>
+
+
+                    <div class="mb-3">
+
+                        <span class="tech-badge">
+                            HTML
+                        </span>
+
+                        <span class="tech-badge">
+                            CSS
+                        </span>
+
+                        <span class="tech-badge">
+                            Bootstrap
+                        </span>
+
+                        <span class="tech-badge">
+                            PHP
+                        </span>
+
+                        <span class="tech-badge">
+                            MySQL
+                        </span>
+
+                    </div>
+
+
+                    <div class="small text-muted">
+
+                        <i class="bi bi-info-circle me-1"></i>
+
+                        Proyek pernah dikerjakan,
+                        namun file proyek saat ini
+                        sudah tidak tersedia.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EXPERIENCE
+====================================================== -->
+
+<section id="experience">
+
+    <div class="container">
+
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="section-label">
+                Pengalaman Profesional
+            </div>
+
+            <h2 class="section-title">
+
+                Pengalaman
+
+                <span>
+                    Kerja
+                </span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Pengalaman di bidang retail, kasir,
+                pelayanan pelanggan, dan operasional.
+
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <!-- PRIMAFOOD -->
+
+            <div class="timeline-item reveal">
+
+                <div class="timeline-dot"></div>
+
+
+                <div class="experience-card">
+
+
+                    <div class="experience-top">
+
+                        <div>
+
+                            <h4>
+                                Crew Store
+                            </h4>
+
+                            <div class="experience-company">
+
+                                PT Primafood International /
+                                Prima Freshmart
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="experience-duration">
+
+                            6 Bulan
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Bertanggung jawab dalam pelayanan
+                        pelanggan, transaksi kasir,
+                        penggunaan sistem POS retail,
+                        penggunaan mesin EDC, penataan produk,
+                        pengecekan barang, serta membantu
+                        kegiatan operasional store sehari-hari.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- WARKOP -->
+
+            <div class="timeline-item reveal">
+
+                <div class="timeline-dot"></div>
+
+
+                <div class="experience-card">
+
+
+                    <div class="experience-top">
+
+                        <div>
+
+                            <h4>
+                                Kasir
+                            </h4>
+
+                            <div class="experience-company">
+
+                                Warkop Kelawai
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="experience-duration">
+
+                            3 Bulan
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Bertanggung jawab dalam melakukan
+                        transaksi pelanggan, menerima pembayaran,
+                        mengoperasikan kasir, memberikan
+                        pelayanan kepada pelanggan, serta
+                        membantu kegiatan operasional sehari-hari.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TOKO OBAT -->
+
+            <div class="timeline-item reveal">
+
+                <div class="timeline-dot"></div>
+
+
+                <div class="experience-card">
+
+
+                    <div class="experience-top">
+
+                        <div>
+
+                            <h4>
+                                Staff
+                            </h4>
+
+                            <div class="experience-company">
+
+                                Toko Obat Sehat
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="experience-duration">
+
+                            6 bulan
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Membantu pelayanan pelanggan,
+                        melayani transaksi, menata produk,
+                        menjaga kerapian toko, serta
+                        membantu kegiatan operasional
+                        sehari-hari.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     STATISTICS
+====================================================== -->
+
+<section>
+
+    <div class="container">
+
+        <div class="stats-wrapper">
+
+            <div class="row">
+
+
+                <div class="col-6 col-md-3 reveal">
+
+                    <div class="stat-item">
+
+                        <div
+                            class="stat-number"
+                            data-target="3">
+
+                            0
+
+                        </div>
+
+                        <div class="stat-label">
+                            Pengalaman Kerja
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3 reveal">
+
+                    <div class="stat-item">
+
+                        <div
+                            class="stat-number"
+                            data-target="1">
+
+                            0
+
+                        </div>
+
+                        <div class="stat-label">
+                            Proyek Utama
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3 reveal">
+
+                    <div class="stat-item">
+
+                        <div
+                            class="stat-number"
+                            data-target="10">
+
+                            0
+
+                        </div>
+
+                        <div class="stat-label">
+                            Keahlian
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3 reveal">
+
+                    <div class="stat-item">
+
+                        <div
+                            class="stat-number"
+                            data-target="100">
+
+                            0
+
+                        </div>
+
+                        <div class="stat-label">
+                            Semangat Belajar
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+====================================================== -->
+
+<section id="contact">
+
+    <div class="container">
+
+
+        <div class="contact-box reveal">
+
+
+            <div class="contact-content">
+
+
+                <i class="bi bi-chat-heart fs-1"></i>
+
+
+                <h2 class="mt-3">
+
+                    Mari Terhubung
+
+                </h2>
+
+
+                <p>
+
+                    Terima kasih telah meluangkan waktu
+                    untuk melihat portofolio saya.
+
+                    Saya terbuka untuk kesempatan kerja,
+                    kolaborasi, maupun diskusi mengenai
+                    teknologi dan pengembangan diri.
+
+                </p>
+
+
+                <div
+                    class="d-flex justify-content-center
+                    gap-3 flex-wrap">
+
+
+                    <a
+                        href="https://wa.me/6285770004283"
+                        target="_blank"
+                        class="contact-btn">
+
+                        <i class="bi bi-whatsapp"></i>
+
+                        WhatsApp
+
+                    </a>
+
+
+                    <a
+                        href="mailto:rafahalkhuzaymah@gmail.com"
+                        class="contact-btn">
+
+                        <i class="bi bi-envelope"></i>
+
+                        Email
+
+                    </a>
+
+
+                    <a
+                        href="https://github.com/araakhzmh"
+                        target="_blank"
+                        class="contact-btn">
+
+                        <i class="bi bi-github"></i>
+
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <p class="mb-0">
+
+            © <span id="currentYear"></span>
+
+            <strong>
+                Rafah Al Khuzaymah
+            </strong>
+
+            · Dibuat dengan
+
+            <i class="bi bi-heart-fill text-danger"></i>
+
+            dan JavaScript
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     TOAST
+====================================================== -->
+
+<div
+    class="custom-toast"
+    id="toast">
+
+    <i class="bi bi-stars text-primary me-2"></i>
+
+    Selamat datang di portofolio saya ✨
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOTSTRAP JS
+====================================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+
+<script>
+
+/* =====================================================
+   DARK MODE
+====================================================== */
+
+const themeButton =
+    document.getElementById("themeButton");
+
+const themeIcon =
+    document.getElementById("themeIcon");
+
+const savedTheme =
+    localStorage.getItem("theme");
+
+
+if (savedTheme === "dark") {
+
+    document.body.classList.add("dark");
+
+    themeIcon.className =
+        "bi bi-sun-fill";
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function () {
+
+        document.body.classList.toggle("dark");
+
+        const isDark =
+            document.body.classList.contains("dark");
+
+
+        if (isDark) {
+
+            themeIcon.className =
+                "bi bi-sun-fill";
+
+            localStorage.setItem(
+                "theme",
+                "dark"
+            );
+
+        }
+
+        else {
+
+            themeIcon.className =
+                "bi bi-moon-fill";
+
+            localStorage.setItem(
+                "theme",
+                "light"
+            );
+
+        }
+
+    }
+);
+
+
+
+/* =====================================================
+   SCROLL REVEAL
+====================================================== */
+
+const reveals =
+    document.querySelectorAll(".reveal");
+
+
+function revealOnScroll() {
+
+    reveals.forEach(function(element) {
+
+        const elementTop =
+            element
+                .getBoundingClientRect()
+                .top;
+
+
+        if (
+            elementTop <
+            window.innerHeight - 80
+        ) {
+
+            element.classList.add("active");
+
+        }
+
+    });
+
+}
+
+
+window.addEventListener(
+    "scroll",
+    revealOnScroll
+);
+
+
+revealOnScroll();
+
+
+
+/* =====================================================
+   SKILL PROGRESS
+====================================================== */
+
+const progressBars =
+    document.querySelectorAll(
+        ".progress-bar"
+    );
+
+
+const progressObserver =
+    new IntersectionObserver(
+
+        function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (
+                    entry.isIntersecting
+                ) {
+
+                    const width =
+                        entry.target
+                            .dataset
+                            .width;
+
+
+                    entry.target.style.width =
+                        width + "%";
+
+
+                    progressObserver.unobserve(
+                        entry.target
+                    );
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: .4
+        }
+
+    );
+
+
+progressBars.forEach(function(bar) {
+
+    progressObserver.observe(bar);
+
+});
+
+
+
+/* =====================================================
+   STAT COUNTER
+====================================================== */
+
+const counters =
+    document.querySelectorAll(
+        ".stat-number"
+    );
+
+
+const counterObserver =
+    new IntersectionObserver(
+
+        function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (
+                    entry.isIntersecting
+                ) {
+
+                    const counter =
+                        entry.target;
+
+                    const target =
+                        Number(
+                            counter.dataset.target
+                        );
+
+
+                    let count = 0;
+
+
+                    const interval =
+                        setInterval(function() {
+
+                            count +=
+                                Math.ceil(
+                                    target / 35
+                                );
+
+
+                            if (
+                                count >= target
+                            ) {
+
+                                count = target;
+
+                                clearInterval(
+                                    interval
+                                );
+
+                            }
+
+
+                            counter.textContent =
+                                count;
+
+                        }, 35);
+
+
+                    counterObserver.unobserve(
+                        counter
+                    );
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: .7
+        }
+
+    );
+
+
+counters.forEach(function(counter) {
+
+    counterObserver.observe(counter);
+
+});
+
+
+
+/* =====================================================
+   3D PROFILE
+====================================================== */
+
+const profileArea =
+    document.getElementById(
+        "profileArea"
+    );
+
+
+const profileRing =
+    document.getElementById(
+        "profileRing"
+    );
+
+
+if (
+    window.matchMedia(
+        "(pointer: fine)"
+    ).matches
+) {
+
+
+    profileArea.addEventListener(
+        "mousemove",
+        function(event) {
+
+
+            const rect =
+                profileArea
+                    .getBoundingClientRect();
+
+
+            const x =
+                event.clientX -
+                rect.left;
+
+
+            const y =
+                event.clientY -
+                rect.top;
+
+
+            const centerX =
+                rect.width / 2;
+
+
+            const centerY =
+                rect.height / 2;
+
+
+            const rotateX =
+                ((y - centerY) /
+                centerY) * -7;
+
+
+            const rotateY =
+                ((x - centerX) /
+                centerX) * 7;
+
+
+            profileRing.style.transform =
+
+                `rotateX(${rotateX}deg)
+                 rotateY(${rotateY}deg)
+                 scale(1.03)`;
+
+        }
+    );
+
+
+    profileArea.addEventListener(
+        "mouseleave",
+        function() {
+
+            profileRing.style.transform =
+                "rotateX(0deg) rotateY(0deg) scale(1)";
+
+        }
+    );
+
+}
+
+
+
+/* =====================================================
+   MOBILE NAVBAR
+====================================================== */
+
+const navLinks =
+    document.querySelectorAll(
+        ".navbar-nav .nav-link"
+    );
+
+
+const navbarCollapse =
+    document.getElementById(
+        "navbarNav"
+    );
+
+
+navLinks.forEach(function(link) {
+
+    link.addEventListener(
+        "click",
+        function() {
+
+
+            if (
+                window.innerWidth < 992
+            ) {
+
+
+                const collapse =
+                    bootstrap.Collapse
+                        .getInstance(
+                            navbarCollapse
+                        );
+
+
+                if (collapse) {
+
+                    collapse.hide();
+
+                }
+
+            }
+
+        }
+    );
+
+});
+
+
+
+/* =====================================================
+   CURRENT YEAR
+====================================================== */
+
+document.getElementById(
+    "currentYear"
+).textContent =
+    new Date().getFullYear();
+
+
+
+/* =====================================================
+   WELCOME TOAST
+====================================================== */
+
+const toast =
+    document.getElementById("toast");
+
+
+window.addEventListener(
+    "load",
+    function() {
+
+
+        setTimeout(function() {
+
+            toast.classList.add("show");
+
+
+            setTimeout(function() {
+
+                toast.classList.remove("show");
+
+            }, 3000);
+
+
+        }, 1000);
+
+    }
+);
+
+</script>
+
+
+</body>
+</html>
